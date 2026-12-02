@@ -1,1 +1,1 @@
-n
+The purpose of this respiratory is to contain python programs to implement the basics of programming concepts. Command prompts are needed within as well. Input, exception and string commands are implemented for basic understanding in this respiratory. 
